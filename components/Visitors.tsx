@@ -27,7 +27,7 @@ export default function Visitors({
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.4, ease: "easeOut" }}
       whileHover={reduceMotion ? undefined : { scale: 1.03 }}
-      className={`fixed bottom-3 right-3 z-50 inline-flex max-w-[calc(100vw-1.5rem)] items-center gap-2 whitespace-nowrap rounded-full border border-neutral-200 bg-white/90 px-3 py-1.5 text-xs font-medium text-neutral-800 shadow-lg backdrop-blur pb-[max(0.375rem,env(safe-area-inset-bottom))] sm:bottom-5 sm:right-5 sm:gap-2.5 sm:px-4 sm:py-2 sm:text-sm md:bottom-6 md:right-6 md:text-base dark:border-neutral-700 dark:bg-neutral-900/90 dark:text-neutral-100 ${className}`}
+      className={`fixed bottom-3 left-3 z-100 inline-flex max-w-[calc(100vw-1.5rem)] items-center gap-2 whitespace-nowrap rounded-full border border-neutral-200 bg-white/90 px-3 py-1.5 text-xs font-medium text-neutral-800 shadow-lg backdrop-blur pb-[max(0.375rem,env(safe-area-inset-bottom))] sm:bottom-5 sm:left-5 sm:gap-2.5 sm:px-4 sm:py-2 sm:text-sm md:bottom-6 md:left-6 md:text-base dark:border-neutral-700 dark:bg-neutral-900/90 dark:text-neutral-100 ${className}`}
       role="status"
       aria-label={`${label}: ${formatted}`}
     >
